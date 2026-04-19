@@ -1,0 +1,145 @@
+@import './variables.scss';
+
+// Headings
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: $font-weight-semibold;
+  line-height: 1.2;
+  color: $text-primary;
+}
+
+h1 {
+  font-size: $font-size-2xl;
+  margin-bottom: $spacing-lg;
+}
+
+h2 {
+  font-size: $font-size-xl;
+  margin-bottom: $spacing-md;
+}
+
+h3 {
+  font-size: $font-size-lg;
+  margin-bottom: $spacing-md;
+}
+
+h4,
+h5,
+h6 {
+  font-size: $font-size-base;
+  margin-bottom: $spacing-sm;
+}
+
+// Paragraph
+p {
+  margin-bottom: $spacing-md;
+  font-size: $font-size-base;
+  line-height: 1.6;
+  color: $text-primary;
+}
+
+// Links
+a {
+  color: $accent-primary;
+  text-decoration: none;
+  transition: color $transition-fast;
+
+  &:hover {
+    color: $accent-primary-hover;
+  }
+
+  &:active {
+    color: darken($accent-primary, 10%);
+  }
+}
+
+// Small text
+small {
+  font-size: $font-size-sm;
+}
+
+// Strong
+strong {
+  font-weight: $font-weight-semibold;
+}
+
+// Emphasis
+em {
+  font-style: italic;
+}
+
+// Lists
+ul,
+ol {
+  margin-bottom: $spacing-md;
+  padding-left: $spacing-lg;
+
+  li {
+    margin-bottom: $spacing-sm;
+  }
+}
+
+// Definition list
+dl {
+  margin-bottom: $spacing-md;
+
+  dt {
+    font-weight: $font-weight-semibold;
+    margin-bottom: $spacing-xs;
+  }
+
+  dd {
+    margin-bottom: $spacing-md;
+    padding-left: $spacing-lg;
+    color: $text-secondary;
+  }
+}
+
+// Utility text classes
+.text-sm {
+  font-size: $font-size-sm;
+}
+
+.text-base {
+  font-size: $font-size-base;
+}
+
+.text-lg {
+  font-size: $font-size-lg;
+}
+
+.text-primary {
+  color: $text-primary;
+}
+
+.text-secondary {
+  color: $text-secondary;
+}
+
+.text-tertiary {
+  color: $text-tertiary;
+}
+
+.text-bold {
+  font-weight: $font-weight-bold;
+}
+
+.text-semibold {
+  font-weight: $font-weight-semibold;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.text-right {
+  text-align: right;
+}
+
+.text-left {
+  text-align: left;
+}

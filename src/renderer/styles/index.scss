@@ -1,0 +1,101 @@
+@import './variables.scss';
+@import './reset.scss';
+@import './typography.scss';
+@import './utilities.scss';
+
+// Root element styles
+html {
+  font-size: 13px;
+  font-family: $font-family-base;
+}
+
+body {
+  background: $background-primary;
+  color: $text-primary;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+// Scrollbar styling (WebKit browsers)
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: $background-secondary;
+}
+
+::-webkit-scrollbar-thumb {
+  background: $border-color-light;
+  border-radius: $radius-sm;
+
+  &:hover {
+    background: $text-tertiary;
+  }
+}
+
+// Code block styling
+code {
+  font-family: $font-family-mono;
+  font-size: $font-size-sm;
+  background: $background-secondary;
+  padding: $spacing-xs $spacing-sm;
+  border-radius: $radius-sm;
+  color: $accent-secondary;
+}
+
+pre {
+  background: $background-secondary;
+  padding: $spacing-md;
+  border-radius: $radius-md;
+  overflow-x: auto;
+  font-family: $font-family-mono;
+  font-size: $font-size-sm;
+  line-height: 1.5;
+
+  code {
+    background: none;
+    padding: 0;
+    color: $text-primary;
+  }
+}
+
+// Button reset
+button {
+  background: none;
+  border: none;
+  color: inherit;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: inherit;
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}
+
+// Input reset
+input,
+textarea,
+select {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+}
+
+// Focus styles
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid $accent-primary;
+  outline-offset: 2px;
+}
+
+// Selection color
+::selection {
+  background: $accent-primary;
+  color: $text-inverse;
+}

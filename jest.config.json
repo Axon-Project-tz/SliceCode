@@ -1,0 +1,25 @@
+{
+  "preset": "ts-jest",
+  "testEnvironment": "node",
+  "roots": [
+    "<rootDir>/src"
+  ],
+  "testMatch": [
+    "**/__tests__/**/*.ts",
+    "**/?(*.)+(spec|test).ts"
+  ],
+  "moduleNameMapper": {
+    "^@/(.*)$": "<rootDir>/src/$1",
+    "^@types/(.*)$": "<rootDir>/src/types/$1",
+    "^@services/(.*)$": "<rootDir>/src/services/$1",
+    "^@ai/(.*)$": "<rootDir>/src/ai-agent/$1",
+    "^@store/(.*)$": "<rootDir>/src/store/$1",
+    "^@utils/(.*)$": "<rootDir>/src/common/utils/$1"
+  },
+  "collectCoverageFrom": [
+    "src/**/*.{ts,tsx}",
+    "!src/**/*.d.ts",
+    "!src/main/index.ts",
+    "!src/renderer/index.tsx"
+  ]
+}

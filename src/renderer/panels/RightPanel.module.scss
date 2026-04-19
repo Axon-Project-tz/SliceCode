@@ -1,0 +1,144 @@
+@import '../styles/variables.scss';
+
+.rightPanel {
+  width: $panel-width-right;
+  height: 100%;
+  background: $background-secondary;
+  border-left: 1px solid $border-color;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.header {
+  padding: $spacing-lg;
+  border-bottom: 1px solid $border-color;
+  flex-shrink: 0;
+
+  h2 {
+    font-size: $font-size-lg;
+    font-weight: $font-weight-semibold;
+    color: $text-primary;
+    margin: 0;
+  }
+}
+
+.content {
+  flex: 1;
+  overflow-y: auto;
+  padding: $spacing-lg;
+  display: flex;
+  flex-direction: column;
+}
+
+.emptyState {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  min-height: 150px;
+
+  p {
+    text-align: center;
+    color: $text-tertiary;
+    margin: 0;
+    font-size: $font-size-sm;
+  }
+}
+
+.messageList {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-md;
+}
+
+.message {
+  padding: $spacing-md;
+  border-radius: $radius-lg;
+  font-size: $font-size-sm;
+  line-height: 1.5;
+
+  p {
+    margin: 0;
+  }
+
+  &.user {
+    background: $accent-primary;
+    color: $text-inverse;
+    margin-left: $spacing-lg;
+
+    p {
+      color: inherit;
+    }
+  }
+
+  &.assistant {
+    background: $background-tertiary;
+    color: $text-primary;
+    margin-right: $spacing-lg;
+
+    p {
+      color: inherit;
+    }
+  }
+}
+
+.inputArea {
+  display: flex;
+  gap: $spacing-sm;
+  padding: $spacing-lg;
+  border-top: 1px solid $border-color;
+  flex-shrink: 0;
+}
+
+.input {
+  flex: 1;
+  padding: $spacing-md;
+  background: $background-tertiary;
+  border: 1px solid $border-color;
+  border-radius: $radius-md;
+  color: $text-primary;
+  font-family: $font-family-base;
+  font-size: $font-size-md;
+  outline: none;
+  transition: all $transition-fast;
+
+  &::placeholder {
+    color: $text-tertiary;
+  }
+
+  &:focus {
+    border-color: $accent-primary;
+    box-shadow: 0 0 0 2px rgba(124, 58, 237, 0.1);
+  }
+}
+
+.sendButton {
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  background: $accent-primary;
+  border: none;
+  border-radius: $radius-md;
+  color: $text-inverse;
+  font-size: $font-size-lg;
+  cursor: pointer;
+  transition: all $transition-fast;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+
+  &:hover {
+    background: $accent-primary-hover;
+  }
+
+  &:active {
+    transform: scale(0.95);
+  }
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}
